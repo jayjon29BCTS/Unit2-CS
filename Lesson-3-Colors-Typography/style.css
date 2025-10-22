@@ -1,0 +1,41 @@
+/* Movie Review CSS Starter File */
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Cedarville+Cursive&family=Chiron+Sung+HK:ital,wght@0,200..900;1,200..900&display=swap');
+/* We'll add styles here step by step! */
+
+body {
+    background-color: #F5F5F5;
+    color: #333333;
+    font-family: 'Roboto', 'sans-serif';
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+header h1 {
+  font-family: "Cedarville Cursive", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+.tagline {
+    font-size: 40px;
+    font-family: "Chiron Sung HK", serif;
+    font-style: italic;
+    color: #eac42b;
+    margin: 0;
+}
+
+/* Step 1: Colors - We'll add these together! */
+
+
+/* Step 2: Typography - Font families coming soon! */
+
+
+/* Step 3: Text styling - Sizes and spacing! */
